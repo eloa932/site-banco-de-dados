@@ -1,0 +1,104 @@
+/* Reset simples para margem e padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px 60px; /* espaço para footer */
+  background-color: #fafafa;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  color: #006064;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav ul li {
+  
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #00796b;
+  font-weight: 600;
+  padding: 8px 12px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a:focus {
+  background-color: #00796b;
+  color: white;
+  border-color: #004d40;
+}
+
+h2 {
+  color: #00796b;
+  margin-bottom: 15px;
+  margin-top: 40px;
+  font-weight: 700;
+  border-bottom: 2px solid #004d40;
+  padding-bottom: 5px;
+}
+
+p {
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-width: 900px;
+  background-color: #006064;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.9rem;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+img{
+    display: block;
+    margin: auto;
+}
+
+body{
+background-color: rgb(243, 245, 253);
+}
